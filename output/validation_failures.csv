@@ -1,0 +1,1253 @@
+Rule,Severity,Table,Row_ID,Message
+DQ-02,CRITICAL,balancesheet.xlsx,1211,"Duplicate (company_id=ZYDUSLIFE, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1212,"Duplicate (company_id=ZYDUSLIFE, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1232,"Duplicate (company_id=ZOMATO, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1233,"Duplicate (company_id=ZOMATO, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1245,"Duplicate (company_id=WIPRO, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1246,"Duplicate (company_id=WIPRO, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1258,"Duplicate (company_id=VEDL, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1259,"Duplicate (company_id=VEDL, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1296,"Duplicate (company_id=UNITDSPR, year=2024, period=nan)"
+DQ-02,CRITICAL,balancesheet.xlsx,1297,"Duplicate (company_id=UNITDSPR, year=2024, period=nan)"
+DQ-02,CRITICAL,cashflow.xlsx,37,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,38,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,39,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,40,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,41,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,42,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,43,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,44,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,45,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,46,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,47,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,48,"Duplicate (company_id=TCS, year=nan, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,62,"Duplicate (company_id=ABB, year=2014.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,63,"Duplicate (company_id=ABB, year=2015.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,64,"Duplicate (company_id=ABB, year=2016.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,65,"Duplicate (company_id=ABB, year=2017.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,66,"Duplicate (company_id=ABB, year=2018.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,67,"Duplicate (company_id=ABB, year=2019.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,68,"Duplicate (company_id=ABB, year=2020.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,69,"Duplicate (company_id=ABB, year=2021.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,70,"Duplicate (company_id=ABB, year=2022.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,71,"Duplicate (company_id=ABB, year=2023.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,72,"Duplicate (company_id=ABB, year=2024.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,73,"Duplicate (company_id=ABB, year=2014.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,74,"Duplicate (company_id=ABB, year=2015.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,75,"Duplicate (company_id=ABB, year=2016.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,76,"Duplicate (company_id=ABB, year=2017.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,77,"Duplicate (company_id=ABB, year=2018.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,78,"Duplicate (company_id=ABB, year=2019.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,79,"Duplicate (company_id=ABB, year=2020.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,80,"Duplicate (company_id=ABB, year=2021.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,81,"Duplicate (company_id=ABB, year=2022.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,82,"Duplicate (company_id=ABB, year=2023.0, period=Mar)"
+DQ-02,CRITICAL,cashflow.xlsx,83,"Duplicate (company_id=ABB, year=2024.0, period=Mar)"
+DQ-02,CRITICAL,documents.xlsx,558,"Duplicate (company_id=HAL, year=2011, period=None)"
+DQ-02,CRITICAL,documents.xlsx,559,"Duplicate (company_id=HAL, year=2011, period=None)"
+DQ-02,CRITICAL,financial_ratios.xlsx,2,"Duplicate (company_id=ABB, year=2014, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,3,"Duplicate (company_id=ABB, year=2014, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,4,"Duplicate (company_id=ABB, year=2015, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,5,"Duplicate (company_id=ABB, year=2015, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,6,"Duplicate (company_id=ABB, year=2016, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,7,"Duplicate (company_id=ABB, year=2016, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,8,"Duplicate (company_id=ABB, year=2017, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,9,"Duplicate (company_id=ABB, year=2017, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,10,"Duplicate (company_id=ABB, year=2018, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,11,"Duplicate (company_id=ABB, year=2018, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,12,"Duplicate (company_id=ABB, year=2019, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,13,"Duplicate (company_id=ABB, year=2019, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,14,"Duplicate (company_id=ABB, year=2020, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,15,"Duplicate (company_id=ABB, year=2020, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,16,"Duplicate (company_id=ABB, year=2021, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,17,"Duplicate (company_id=ABB, year=2021, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,18,"Duplicate (company_id=ABB, year=2022, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,19,"Duplicate (company_id=ABB, year=2022, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,20,"Duplicate (company_id=ABB, year=2023, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,21,"Duplicate (company_id=ABB, year=2023, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,22,"Duplicate (company_id=ABB, year=2024, period=Mar)"
+DQ-02,CRITICAL,financial_ratios.xlsx,23,"Duplicate (company_id=ABB, year=2024, period=Mar)"
+DQ-03,CRITICAL,profitandloss.xlsx,1263,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1264,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1265,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1266,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1267,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1268,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1269,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1270,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1271,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1272,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1273,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1274,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1275,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,profitandloss.xlsx,1276,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1277,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1278,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1279,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1280,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1281,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1282,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1283,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1284,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1285,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1286,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1287,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1288,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,profitandloss.xlsx,1289,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1290,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1291,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1292,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1293,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1294,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1295,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1296,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1297,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1298,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1299,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1300,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1301,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,profitandloss.xlsx,1302,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1303,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1304,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1305,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1306,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1307,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1308,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1309,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1310,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1311,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1312,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1313,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1314,Invalid company_id: VBL
+DQ-03,CRITICAL,profitandloss.xlsx,1315,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1316,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1317,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1318,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1319,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1320,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1321,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1322,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1323,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1324,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1325,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1326,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1327,Invalid company_id: VEDL
+DQ-03,CRITICAL,profitandloss.xlsx,1328,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1329,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1330,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1331,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1332,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1333,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1334,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1335,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1336,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1337,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1338,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1339,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1340,Invalid company_id: WIPRO
+DQ-03,CRITICAL,profitandloss.xlsx,1341,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1342,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1343,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1344,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1345,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1346,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1347,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1348,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,profitandloss.xlsx,1349,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1350,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1351,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1352,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1353,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1354,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1355,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1356,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1357,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1358,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1359,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1360,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,profitandloss.xlsx,1361,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1200,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1201,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1202,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1203,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1204,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1205,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1206,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1207,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1208,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1209,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1210,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1211,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1212,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,balancesheet.xlsx,1226,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1227,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1228,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1229,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1230,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1231,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1232,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1233,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,balancesheet.xlsx,1234,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1235,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1236,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1237,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1238,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1239,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1240,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1241,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1242,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1243,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1244,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1245,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1246,Invalid company_id: WIPRO
+DQ-03,CRITICAL,balancesheet.xlsx,1247,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1248,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1249,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1250,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1251,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1252,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1253,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1254,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1255,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1256,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1257,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1258,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1259,Invalid company_id: VEDL
+DQ-03,CRITICAL,balancesheet.xlsx,1285,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1286,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1287,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1288,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1289,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1290,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1291,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1292,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1293,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1294,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1295,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1296,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1297,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,balancesheet.xlsx,1298,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1299,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1300,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1301,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1302,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1303,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1304,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1305,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1306,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1307,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1308,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1309,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,balancesheet.xlsx,1323,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1324,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1325,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1326,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1327,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1328,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1329,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1330,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1331,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1332,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1333,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1334,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,balancesheet.xlsx,1335,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,189,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,190,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,191,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,192,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,193,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,194,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,195,Invalid company_id: AGTL
+DQ-03,CRITICAL,cashflow.xlsx,1170,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1171,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1172,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1173,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1174,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1175,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1176,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1177,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1178,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1179,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1180,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1181,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,cashflow.xlsx,1182,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1183,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1184,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1185,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1186,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1187,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1188,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1189,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1190,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1191,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1192,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1193,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,cashflow.xlsx,1194,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1195,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1196,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1197,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1198,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1199,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1200,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1201,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1202,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1203,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1204,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1205,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,cashflow.xlsx,1206,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1207,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1208,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1209,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1210,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1211,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1212,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1213,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1214,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1215,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1216,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1217,Invalid company_id: VBL
+DQ-03,CRITICAL,cashflow.xlsx,1218,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1219,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1220,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1221,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1222,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1223,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1224,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1225,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1226,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1227,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1228,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1229,Invalid company_id: VEDL
+DQ-03,CRITICAL,cashflow.xlsx,1230,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1231,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1232,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1233,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1234,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1235,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1236,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1237,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1238,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1239,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1240,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1241,Invalid company_id: WIPRO
+DQ-03,CRITICAL,cashflow.xlsx,1242,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,cashflow.xlsx,1243,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,cashflow.xlsx,1244,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,cashflow.xlsx,1245,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,cashflow.xlsx,1246,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,cashflow.xlsx,1247,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1248,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1249,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1250,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1251,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1252,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1253,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1254,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1255,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1256,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1257,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,cashflow.xlsx,1258,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,analysis.xlsx,17,Invalid company_id: WIPRO
+DQ-03,CRITICAL,analysis.xlsx,18,Invalid company_id: WIPRO
+DQ-03,CRITICAL,analysis.xlsx,19,Invalid company_id: WIPRO
+DQ-03,CRITICAL,analysis.xlsx,20,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1458,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1459,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1460,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1461,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1462,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1463,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1464,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1465,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1466,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1467,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1468,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1469,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1470,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1471,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1472,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1473,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,documents.xlsx,1474,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1475,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1476,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1477,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1478,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1479,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1480,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1481,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1482,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1483,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1484,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1485,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1486,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1487,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1488,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1489,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,documents.xlsx,1490,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1491,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1492,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1493,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1494,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1495,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1496,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1497,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1498,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1499,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1500,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1501,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1502,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1503,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1504,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1505,Invalid company_id: UNITDSPR
+DQ-03,CRITICAL,documents.xlsx,1506,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1507,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1508,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1509,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1510,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1511,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1512,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1513,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1514,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1515,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1516,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1517,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1518,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1519,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1520,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1521,Invalid company_id: VBL
+DQ-03,CRITICAL,documents.xlsx,1522,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1523,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1524,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1525,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1526,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1527,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1528,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1529,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1530,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1531,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1532,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1533,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1534,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1535,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1536,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1537,Invalid company_id: VEDL
+DQ-03,CRITICAL,documents.xlsx,1538,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1539,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1540,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1541,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1542,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1543,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1544,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1545,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1546,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1547,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1548,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1549,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1550,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1551,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1552,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1553,Invalid company_id: WIPRO
+DQ-03,CRITICAL,documents.xlsx,1554,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1555,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1556,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1557,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1558,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1559,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1560,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1561,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1562,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1563,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1564,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1565,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1566,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1567,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1568,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1569,Invalid company_id: ZOMATO
+DQ-03,CRITICAL,documents.xlsx,1570,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1571,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1572,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1573,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1574,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1575,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1576,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1577,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1578,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1579,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1580,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1581,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1582,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1583,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1584,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,documents.xlsx,1585,Invalid company_id: ZYDUSLIFE
+DQ-03,CRITICAL,prosandcons.xlsx,12,Invalid company_id: WIPRO
+DQ-03,CRITICAL,prosandcons.xlsx,13,Invalid company_id: WIPRO
+DQ-03,CRITICAL,financial_ratios.xlsx,1149,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1150,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1151,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1152,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1153,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1154,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1155,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1156,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1157,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1158,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1159,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1160,Invalid company_id: ULTRACEMCO
+DQ-03,CRITICAL,financial_ratios.xlsx,1161,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1162,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1163,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1164,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1165,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1166,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1167,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1168,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1169,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1170,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1171,Invalid company_id: UNIONBANK
+DQ-03,CRITICAL,financial_ratios.xlsx,1172,Invalid company_id: UNIONBANK
+DQ-05,WARNING,profitandloss.xlsx,219,"OPM mismatch (calc=30.58, reported=1353.0)"
+DQ-05,WARNING,profitandloss.xlsx,220,"OPM mismatch (calc=31.47, reported=2307.0)"
+DQ-05,WARNING,profitandloss.xlsx,221,"OPM mismatch (calc=31.36, reported=3097.0)"
+DQ-05,WARNING,profitandloss.xlsx,222,"OPM mismatch (calc=32.61, reported=3466.0)"
+DQ-05,WARNING,profitandloss.xlsx,223,"OPM mismatch (calc=53.45, reported=-5715.0)"
+DQ-05,WARNING,profitandloss.xlsx,224,"OPM mismatch (calc=63.12, reported=-10277.0)"
+DQ-05,WARNING,profitandloss.xlsx,225,"OPM mismatch (calc=49.39, reported=-5447.0)"
+DQ-05,WARNING,profitandloss.xlsx,226,"OPM mismatch (calc=55.98, reported=-9859.0)"
+DQ-05,WARNING,profitandloss.xlsx,227,"OPM mismatch (calc=50.12, reported=-2510.0)"
+DQ-05,WARNING,profitandloss.xlsx,228,"OPM mismatch (calc=44.47, reported=3170.0)"
+DQ-05,WARNING,profitandloss.xlsx,229,"OPM mismatch (calc=34.16, reported=13857.0)"
+DQ-05,WARNING,profitandloss.xlsx,230,"OPM mismatch (calc=34.69, reported=11952.0)"
+DQ-05,WARNING,profitandloss.xlsx,231,"OPM mismatch (calc=36.94, reported=9061.0)"
+DQ-05,WARNING,profitandloss.xlsx,258,"OPM mismatch (calc=32.49, reported=1367.0)"
+DQ-05,WARNING,profitandloss.xlsx,259,"OPM mismatch (calc=32.25, reported=1986.0)"
+DQ-05,WARNING,profitandloss.xlsx,260,"OPM mismatch (calc=32.60, reported=2867.0)"
+DQ-05,WARNING,profitandloss.xlsx,261,"OPM mismatch (calc=32.28, reported=3935.0)"
+DQ-05,WARNING,profitandloss.xlsx,262,"OPM mismatch (calc=29.50, reported=6310.0)"
+DQ-05,WARNING,profitandloss.xlsx,263,"OPM mismatch (calc=34.73, reported=7608.0)"
+DQ-05,WARNING,profitandloss.xlsx,264,"OPM mismatch (calc=40.64, reported=6314.0)"
+DQ-05,WARNING,profitandloss.xlsx,265,"OPM mismatch (calc=37.55, reported=9906.0)"
+DQ-05,WARNING,profitandloss.xlsx,266,"OPM mismatch (calc=30.65, reported=16018.0)"
+DQ-05,WARNING,profitandloss.xlsx,267,"OPM mismatch (calc=29.29, reported=19987.0)"
+DQ-05,WARNING,profitandloss.xlsx,268,"OPM mismatch (calc=30.42, reported=21417.0)"
+DQ-05,WARNING,profitandloss.xlsx,269,"OPM mismatch (calc=30.05, reported=1006.0)"
+DQ-05,WARNING,profitandloss.xlsx,270,"OPM mismatch (calc=29.78, reported=809.0)"
+DQ-05,WARNING,profitandloss.xlsx,271,"OPM mismatch (calc=29.98, reported=902.0)"
+DQ-05,WARNING,profitandloss.xlsx,272,"OPM mismatch (calc=55.44, reported=-11700.0)"
+DQ-05,WARNING,profitandloss.xlsx,273,"OPM mismatch (calc=43.28, reported=-4372.0)"
+DQ-05,WARNING,profitandloss.xlsx,274,"OPM mismatch (calc=56.65, reported=-9197.0)"
+DQ-05,WARNING,profitandloss.xlsx,275,"OPM mismatch (calc=48.79, reported=-5414.0)"
+DQ-05,WARNING,profitandloss.xlsx,276,"OPM mismatch (calc=51.44, reported=-11728.0)"
+DQ-05,WARNING,profitandloss.xlsx,277,"OPM mismatch (calc=51.23, reported=-6957.0)"
+DQ-05,WARNING,profitandloss.xlsx,278,"OPM mismatch (calc=51.12, reported=-2948.0)"
+DQ-05,WARNING,profitandloss.xlsx,279,"OPM mismatch (calc=40.45, reported=6329.0)"
+DQ-05,WARNING,profitandloss.xlsx,280,"OPM mismatch (calc=37.49, reported=4102.0)"
+DQ-05,WARNING,profitandloss.xlsx,281,"OPM mismatch (calc=37.42, reported=3526.0)"
+DQ-05,WARNING,profitandloss.xlsx,360,"OPM mismatch (calc=21.18, reported=655.0)"
+DQ-05,WARNING,profitandloss.xlsx,361,"OPM mismatch (calc=24.35, reported=-672.0)"
+DQ-05,WARNING,profitandloss.xlsx,362,"OPM mismatch (calc=23.51, reported=-621.0)"
+DQ-05,WARNING,profitandloss.xlsx,363,"OPM mismatch (calc=40.38, reported=-8008.0)"
+DQ-05,WARNING,profitandloss.xlsx,364,"OPM mismatch (calc=37.85, reported=-5775.0)"
+DQ-05,WARNING,profitandloss.xlsx,365,"OPM mismatch (calc=61.87, reported=-13350.0)"
+DQ-05,WARNING,profitandloss.xlsx,366,"OPM mismatch (calc=56.73, reported=-11590.0)"
+DQ-05,WARNING,profitandloss.xlsx,367,"OPM mismatch (calc=53.88, reported=-12867.0)"
+DQ-05,WARNING,profitandloss.xlsx,368,"OPM mismatch (calc=61.83, reported=-18367.0)"
+DQ-05,WARNING,profitandloss.xlsx,369,"OPM mismatch (calc=58.39, reported=-13657.0)"
+DQ-05,WARNING,profitandloss.xlsx,370,"OPM mismatch (calc=49.80, reported=-9877.0)"
+DQ-05,WARNING,profitandloss.xlsx,371,"OPM mismatch (calc=41.75, reported=-7745.0)"
+DQ-05,WARNING,profitandloss.xlsx,372,"OPM mismatch (calc=40.23, reported=-8985.0)"
+DQ-05,WARNING,profitandloss.xlsx,373,"OPM mismatch (calc=26.77, reported=472.0)"
+DQ-05,WARNING,profitandloss.xlsx,374,"OPM mismatch (calc=28.42, reported=578.0)"
+DQ-05,WARNING,profitandloss.xlsx,375,"OPM mismatch (calc=28.56, reported=696.0)"
+DQ-05,WARNING,profitandloss.xlsx,376,"OPM mismatch (calc=30.04, reported=899.0)"
+DQ-05,WARNING,profitandloss.xlsx,377,"OPM mismatch (calc=28.16, reported=1143.0)"
+DQ-05,WARNING,profitandloss.xlsx,378,"OPM mismatch (calc=26.10, reported=1451.0)"
+DQ-05,WARNING,profitandloss.xlsx,379,"OPM mismatch (calc=22.96, reported=1888.0)"
+DQ-05,WARNING,profitandloss.xlsx,380,"OPM mismatch (calc=27.79, reported=1699.0)"
+DQ-05,WARNING,profitandloss.xlsx,381,"OPM mismatch (calc=30.40, reported=2094.0)"
+DQ-05,WARNING,profitandloss.xlsx,382,"OPM mismatch (calc=28.83, reported=2924.0)"
+DQ-05,WARNING,profitandloss.xlsx,383,"OPM mismatch (calc=28.10, reported=3515.0)"
+DQ-05,WARNING,profitandloss.xlsx,384,"OPM mismatch (calc=28.10, reported=4548.0)"
+DQ-05,WARNING,profitandloss.xlsx,385,"OPM mismatch (calc=28.67, reported=5175.0)"
+DQ-05,WARNING,profitandloss.xlsx,386,"OPM mismatch (calc=73.26, reported=2214.0)"
+DQ-05,WARNING,profitandloss.xlsx,387,"OPM mismatch (calc=78.90, reported=2147.0)"
+DQ-05,WARNING,profitandloss.xlsx,388,"OPM mismatch (calc=80.94, reported=2163.0)"
+DQ-05,WARNING,profitandloss.xlsx,389,"OPM mismatch (calc=82.02, reported=2480.0)"
+DQ-05,WARNING,profitandloss.xlsx,390,"OPM mismatch (calc=82.66, reported=2496.0)"
+DQ-05,WARNING,profitandloss.xlsx,391,"OPM mismatch (calc=81.35, reported=2826.0)"
+DQ-05,WARNING,profitandloss.xlsx,392,"OPM mismatch (calc=81.07, reported=3097.0)"
+DQ-05,WARNING,profitandloss.xlsx,393,"OPM mismatch (calc=81.29, reported=3206.0)"
+DQ-05,WARNING,profitandloss.xlsx,394,"OPM mismatch (calc=77.80, reported=4252.0)"
+DQ-05,WARNING,profitandloss.xlsx,395,"OPM mismatch (calc=79.08, reported=4553.0)"
+DQ-05,WARNING,profitandloss.xlsx,396,"OPM mismatch (calc=77.91, reported=5027.0)"
+DQ-05,WARNING,profitandloss.xlsx,397,"OPM mismatch (calc=75.59, reported=6291.0)"
+DQ-05,WARNING,profitandloss.xlsx,398,"OPM mismatch (calc=74.40, reported=6906.0)"
+DQ-05,WARNING,profitandloss.xlsx,399,"OPM mismatch (calc=73.52, reported=18087.0)"
+DQ-05,WARNING,profitandloss.xlsx,400,"OPM mismatch (calc=74.84, reported=17766.0)"
+DQ-05,WARNING,profitandloss.xlsx,401,"OPM mismatch (calc=76.60, reported=17343.0)"
+DQ-05,WARNING,profitandloss.xlsx,402,"OPM mismatch (calc=75.96, reported=18714.0)"
+DQ-05,WARNING,profitandloss.xlsx,403,"OPM mismatch (calc=84.07, reported=12448.0)"
+DQ-05,WARNING,profitandloss.xlsx,404,"OPM mismatch (calc=89.10, reported=9288.0)"
+DQ-05,WARNING,profitandloss.xlsx,405,"OPM mismatch (calc=74.89, reported=25007.0)"
+DQ-05,WARNING,profitandloss.xlsx,406,"OPM mismatch (calc=77.54, reported=21581.0)"
+DQ-05,WARNING,profitandloss.xlsx,407,"OPM mismatch (calc=79.31, reported=18628.0)"
+DQ-05,WARNING,profitandloss.xlsx,408,"OPM mismatch (calc=77.47, reported=24721.0)"
+DQ-05,WARNING,profitandloss.xlsx,409,"OPM mismatch (calc=68.01, reported=44232.0)"
+DQ-05,WARNING,profitandloss.xlsx,410,"OPM mismatch (calc=66.29, reported=47971.0)"
+DQ-05,WARNING,profitandloss.xlsx,411,"OPM mismatch (calc=66.78, reported=46610.0)"
+DQ-05,WARNING,profitandloss.xlsx,568,"OPM mismatch (calc=35.22, reported=3534.0)"
+DQ-05,WARNING,profitandloss.xlsx,569,"OPM mismatch (calc=31.74, reported=5602.0)"
+DQ-05,WARNING,profitandloss.xlsx,570,"OPM mismatch (calc=31.90, reported=7214.0)"
+DQ-05,WARNING,profitandloss.xlsx,571,"OPM mismatch (calc=31.75, reported=9037.0)"
+DQ-05,WARNING,profitandloss.xlsx,572,"OPM mismatch (calc=32.56, reported=11374.0)"
+DQ-05,WARNING,profitandloss.xlsx,573,"OPM mismatch (calc=34.63, reported=13374.0)"
+DQ-05,WARNING,profitandloss.xlsx,574,"OPM mismatch (calc=33.15, reported=16592.0)"
+DQ-05,WARNING,profitandloss.xlsx,575,"OPM mismatch (calc=37.20, reported=14593.0)"
+DQ-05,WARNING,profitandloss.xlsx,576,"OPM mismatch (calc=40.81, reported=16848.0)"
+DQ-05,WARNING,profitandloss.xlsx,577,"OPM mismatch (calc=41.61, reported=20795.0)"
+DQ-05,WARNING,profitandloss.xlsx,578,"OPM mismatch (calc=36.92, reported=29932.0)"
+DQ-05,WARNING,profitandloss.xlsx,579,"OPM mismatch (calc=61.41, reported=-44685.0)"
+DQ-05,WARNING,profitandloss.xlsx,580,"OPM mismatch (calc=62.61, reported=-57587.0)"
+DQ-05,WARNING,profitandloss.xlsx,581,"OPM mismatch (calc=96.27, reported=525.0)"
+DQ-05,WARNING,profitandloss.xlsx,582,"OPM mismatch (calc=96.48, reported=605.0)"
+DQ-05,WARNING,profitandloss.xlsx,583,"OPM mismatch (calc=96.79, reported=874.0)"
+DQ-05,WARNING,profitandloss.xlsx,584,"OPM mismatch (calc=94.74, reported=953.0)"
+DQ-05,WARNING,profitandloss.xlsx,585,"OPM mismatch (calc=96.83, reported=972.0)"
+DQ-05,WARNING,profitandloss.xlsx,586,"OPM mismatch (calc=96.67, reported=1074.0)"
+DQ-05,WARNING,profitandloss.xlsx,587,"OPM mismatch (calc=96.87, reported=1215.0)"
+DQ-05,WARNING,profitandloss.xlsx,588,"OPM mismatch (calc=96.12, reported=1141.0)"
+DQ-05,WARNING,profitandloss.xlsx,589,"OPM mismatch (calc=98.27, reported=1235.0)"
+DQ-05,WARNING,profitandloss.xlsx,590,"OPM mismatch (calc=98.84, reported=778.0)"
+DQ-05,WARNING,profitandloss.xlsx,591,"OPM mismatch (calc=99.89, reported=80.0)"
+DQ-05,WARNING,profitandloss.xlsx,592,"OPM mismatch (calc=99.48, reported=531.0)"
+DQ-05,WARNING,profitandloss.xlsx,593,"OPM mismatch (calc=99.28, reported=725.0)"
+DQ-05,WARNING,profitandloss.xlsx,594,"OPM mismatch (calc=85.94, reported=3553.0)"
+DQ-05,WARNING,profitandloss.xlsx,595,"OPM mismatch (calc=87.22, reported=3520.0)"
+DQ-05,WARNING,profitandloss.xlsx,596,"OPM mismatch (calc=84.45, reported=4424.0)"
+DQ-05,WARNING,profitandloss.xlsx,597,"OPM mismatch (calc=83.97, reported=4585.0)"
+DQ-05,WARNING,profitandloss.xlsx,598,"OPM mismatch (calc=83.57, reported=5334.0)"
+DQ-05,WARNING,profitandloss.xlsx,599,"OPM mismatch (calc=85.21, reported=5025.0)"
+DQ-05,WARNING,profitandloss.xlsx,600,"OPM mismatch (calc=86.09, reported=4070.0)"
+DQ-05,WARNING,profitandloss.xlsx,601,"OPM mismatch (calc=86.90, reported=4058.0)"
+DQ-05,WARNING,profitandloss.xlsx,602,"OPM mismatch (calc=88.98, reported=3256.0)"
+DQ-05,WARNING,profitandloss.xlsx,603,"OPM mismatch (calc=88.00, reported=4099.0)"
+DQ-05,WARNING,profitandloss.xlsx,604,"OPM mismatch (calc=86.15, reported=5235.0)"
+DQ-05,WARNING,profitandloss.xlsx,605,"OPM mismatch (calc=86.13, reported=5561.0)"
+DQ-05,WARNING,profitandloss.xlsx,606,"OPM mismatch (calc=90.40, reported=7699.0)"
+DQ-05,WARNING,profitandloss.xlsx,607,"OPM mismatch (calc=90.85, reported=8024.0)"
+DQ-05,WARNING,profitandloss.xlsx,608,"OPM mismatch (calc=91.52, reported=8844.0)"
+DQ-05,WARNING,profitandloss.xlsx,609,"OPM mismatch (calc=92.12, reported=7778.0)"
+DQ-05,WARNING,profitandloss.xlsx,610,"OPM mismatch (calc=87.71, reported=12317.0)"
+DQ-05,WARNING,profitandloss.xlsx,611,"OPM mismatch (calc=88.11, reported=13695.0)"
+DQ-05,WARNING,profitandloss.xlsx,612,"OPM mismatch (calc=88.12, reported=15511.0)"
+DQ-05,WARNING,profitandloss.xlsx,613,"OPM mismatch (calc=87.89, reported=14306.0)"
+DQ-05,WARNING,profitandloss.xlsx,614,"OPM mismatch (calc=86.70, reported=17559.0)"
+DQ-05,WARNING,profitandloss.xlsx,615,"OPM mismatch (calc=85.47, reported=28347.0)"
+DQ-05,WARNING,profitandloss.xlsx,616,"OPM mismatch (calc=89.85, reported=22666.0)"
+DQ-05,WARNING,profitandloss.xlsx,617,"OPM mismatch (calc=88.95, reported=23872.0)"
+DQ-05,WARNING,profitandloss.xlsx,618,"OPM mismatch (calc=87.53, reported=27931.0)"
+DQ-05,WARNING,profitandloss.xlsx,619,"OPM mismatch (calc=84.37, reported=4220.0)"
+DQ-05,WARNING,profitandloss.xlsx,620,"OPM mismatch (calc=83.72, reported=4759.0)"
+DQ-05,WARNING,profitandloss.xlsx,621,"OPM mismatch (calc=83.07, reported=5412.0)"
+DQ-05,WARNING,profitandloss.xlsx,622,"OPM mismatch (calc=81.64, reported=5910.0)"
+DQ-05,WARNING,profitandloss.xlsx,623,"OPM mismatch (calc=80.92, reported=6328.0)"
+DQ-05,WARNING,profitandloss.xlsx,624,"OPM mismatch (calc=78.90, reported=7499.0)"
+DQ-05,WARNING,profitandloss.xlsx,625,"OPM mismatch (calc=77.41, reported=8880.0)"
+DQ-05,WARNING,profitandloss.xlsx,626,"OPM mismatch (calc=75.21, reported=9861.0)"
+DQ-05,WARNING,profitandloss.xlsx,627,"OPM mismatch (calc=75.28, reported=11626.0)"
+DQ-05,WARNING,profitandloss.xlsx,628,"OPM mismatch (calc=75.49, reported=12857.0)"
+DQ-05,WARNING,profitandloss.xlsx,629,"OPM mismatch (calc=76.65, reported=14147.0)"
+DQ-05,WARNING,profitandloss.xlsx,630,"OPM mismatch (calc=76.32, reported=14659.0)"
+DQ-05,WARNING,profitandloss.xlsx,631,"OPM mismatch (calc=76.45, reported=14759.0)"
+DQ-05,WARNING,profitandloss.xlsx,632,"OPM mismatch (calc=70.59, reported=-15085.0)"
+DQ-05,WARNING,profitandloss.xlsx,633,"OPM mismatch (calc=66.40, reported=-13084.0)"
+DQ-05,WARNING,profitandloss.xlsx,634,"OPM mismatch (calc=70.53, reported=-16120.0)"
+DQ-05,WARNING,profitandloss.xlsx,635,"OPM mismatch (calc=88.12, reported=-26955.0)"
+DQ-05,WARNING,profitandloss.xlsx,636,"OPM mismatch (calc=104.76, reported=-37737.0)"
+DQ-05,WARNING,profitandloss.xlsx,637,"OPM mismatch (calc=117.12, reported=-44906.0)"
+DQ-05,WARNING,profitandloss.xlsx,638,"OPM mismatch (calc=116.38, reported=-50971.0)"
+DQ-05,WARNING,profitandloss.xlsx,639,"OPM mismatch (calc=100.62, reported=-45190.0)"
+DQ-05,WARNING,profitandloss.xlsx,640,"OPM mismatch (calc=102.41, reported=-44805.0)"
+DQ-05,WARNING,profitandloss.xlsx,641,"OPM mismatch (calc=84.69, reported=-26558.0)"
+DQ-05,WARNING,profitandloss.xlsx,642,"OPM mismatch (calc=72.57, reported=-17341.0)"
+DQ-05,WARNING,profitandloss.xlsx,643,"OPM mismatch (calc=62.41, reported=-14152.0)"
+DQ-05,WARNING,profitandloss.xlsx,644,"OPM mismatch (calc=69.63, reported=-31575.0)"
+DQ-05,WARNING,profitandloss.xlsx,645,"OPM mismatch (calc=104.46, reported=-178.0)"
+DQ-05,WARNING,profitandloss.xlsx,646,"OPM mismatch (calc=105.19, reported=-225.0)"
+DQ-05,WARNING,profitandloss.xlsx,647,"OPM mismatch (calc=105.24, reported=-221.0)"
+DQ-05,WARNING,profitandloss.xlsx,648,"OPM mismatch (calc=87.34, reported=764.0)"
+DQ-05,WARNING,profitandloss.xlsx,649,"OPM mismatch (calc=87.78, reported=919.0)"
+DQ-05,WARNING,profitandloss.xlsx,650,"OPM mismatch (calc=103.79, reported=-262.0)"
+DQ-05,WARNING,profitandloss.xlsx,651,"OPM mismatch (calc=85.05, reported=1669.0)"
+DQ-05,WARNING,profitandloss.xlsx,652,"OPM mismatch (calc=84.61, reported=1772.0)"
+DQ-05,WARNING,profitandloss.xlsx,653,"OPM mismatch (calc=82.97, reported=2072.0)"
+DQ-05,WARNING,profitandloss.xlsx,654,"OPM mismatch (calc=93.66, reported=1016.0)"
+DQ-05,WARNING,profitandloss.xlsx,655,"OPM mismatch (calc=92.93, reported=1264.0)"
+DQ-05,WARNING,profitandloss.xlsx,656,"OPM mismatch (calc=87.42, reported=2577.0)"
+DQ-05,WARNING,profitandloss.xlsx,657,"OPM mismatch (calc=85.57, reported=3363.0)"
+DQ-05,WARNING,profitandloss.xlsx,658,"OPM mismatch (calc=96.28, reported=745.0)"
+DQ-05,WARNING,profitandloss.xlsx,659,"OPM mismatch (calc=93.13, reported=1504.0)"
+DQ-05,WARNING,profitandloss.xlsx,660,"OPM mismatch (calc=95.20, reported=1655.0)"
+DQ-05,WARNING,profitandloss.xlsx,661,"OPM mismatch (calc=91.17, reported=1842.0)"
+DQ-05,WARNING,profitandloss.xlsx,662,"OPM mismatch (calc=95.22, reported=1806.0)"
+DQ-05,WARNING,profitandloss.xlsx,663,"OPM mismatch (calc=95.44, reported=1771.0)"
+DQ-05,WARNING,profitandloss.xlsx,664,"OPM mismatch (calc=98.70, reported=541.0)"
+DQ-05,WARNING,profitandloss.xlsx,665,"OPM mismatch (calc=101.52, reported=-319.0)"
+DQ-05,WARNING,profitandloss.xlsx,666,"OPM mismatch (calc=100.47, reported=-390.0)"
+DQ-05,WARNING,profitandloss.xlsx,667,"OPM mismatch (calc=103.40, reported=-2163.0)"
+DQ-05,WARNING,profitandloss.xlsx,668,"OPM mismatch (calc=103.48, reported=-1757.0)"
+DQ-05,WARNING,profitandloss.xlsx,669,"OPM mismatch (calc=102.03, reported=-1829.0)"
+DQ-05,WARNING,profitandloss.xlsx,670,"OPM mismatch (calc=99.59, reported=321.0)"
+DQ-05,WARNING,profitandloss.xlsx,697,"OPM mismatch (calc=27.88, reported=286.0)"
+DQ-05,WARNING,profitandloss.xlsx,698,"OPM mismatch (calc=30.95, reported=335.0)"
+DQ-05,WARNING,profitandloss.xlsx,699,"OPM mismatch (calc=32.33, reported=288.0)"
+DQ-05,WARNING,profitandloss.xlsx,700,"OPM mismatch (calc=35.28, reported=329.0)"
+DQ-05,WARNING,profitandloss.xlsx,701,"OPM mismatch (calc=39.46, reported=379.0)"
+DQ-05,WARNING,profitandloss.xlsx,702,"OPM mismatch (calc=37.93, reported=942.0)"
+DQ-05,WARNING,profitandloss.xlsx,703,"OPM mismatch (calc=41.70, reported=-437.0)"
+DQ-05,WARNING,profitandloss.xlsx,704,"OPM mismatch (calc=43.81, reported=-553.0)"
+DQ-05,WARNING,profitandloss.xlsx,705,"OPM mismatch (calc=55.16, reported=-2469.0)"
+DQ-05,WARNING,profitandloss.xlsx,706,"OPM mismatch (calc=51.39, reported=-839.0)"
+DQ-05,WARNING,profitandloss.xlsx,707,"OPM mismatch (calc=42.69, reported=2067.0)"
+DQ-05,WARNING,profitandloss.xlsx,708,"OPM mismatch (calc=38.55, reported=2978.0)"
+DQ-05,WARNING,profitandloss.xlsx,709,"OPM mismatch (calc=41.03, reported=1323.0)"
+DQ-05,WARNING,profitandloss.xlsx,815,"OPM mismatch (calc=60.92, reported=-1789.0)"
+DQ-05,WARNING,profitandloss.xlsx,816,"OPM mismatch (calc=58.84, reported=-1379.0)"
+DQ-05,WARNING,profitandloss.xlsx,817,"OPM mismatch (calc=72.96, reported=-3366.0)"
+DQ-05,WARNING,profitandloss.xlsx,818,"OPM mismatch (calc=56.57, reported=-2263.0)"
+DQ-05,WARNING,profitandloss.xlsx,819,"OPM mismatch (calc=66.44, reported=-3965.0)"
+DQ-05,WARNING,profitandloss.xlsx,820,"OPM mismatch (calc=66.87, reported=-4141.0)"
+DQ-05,WARNING,profitandloss.xlsx,821,"OPM mismatch (calc=66.23, reported=-5114.0)"
+DQ-05,WARNING,profitandloss.xlsx,822,"OPM mismatch (calc=67.45, reported=-5005.0)"
+DQ-05,WARNING,profitandloss.xlsx,823,"OPM mismatch (calc=90.83, reported=-9958.0)"
+DQ-05,WARNING,profitandloss.xlsx,824,"OPM mismatch (calc=90.98, reported=-8512.0)"
+DQ-05,WARNING,profitandloss.xlsx,825,"OPM mismatch (calc=79.44, reported=-5746.0)"
+DQ-05,WARNING,profitandloss.xlsx,826,"OPM mismatch (calc=83.67, reported=-13382.0)"
+DQ-05,WARNING,profitandloss.xlsx,827,"OPM mismatch (calc=79.42, reported=-14146.0)"
+DQ-05,WARNING,profitandloss.xlsx,1362,"OPM mismatch (calc=90.71, reported=855.0)"
+DQ-05,WARNING,profitandloss.xlsx,1363,"OPM mismatch (calc=96.11, reported=433.0)"
+DQ-05,WARNING,profitandloss.xlsx,1364,"OPM mismatch (calc=86.33, reported=1904.0)"
+DQ-05,WARNING,profitandloss.xlsx,1365,"OPM mismatch (calc=80.40, reported=3164.0)"
+DQ-05,WARNING,profitandloss.xlsx,1366,"OPM mismatch (calc=88.06, reported=2219.0)"
+DQ-05,WARNING,profitandloss.xlsx,1367,"OPM mismatch (calc=86.84, reported=3030.0)"
+DQ-05,WARNING,profitandloss.xlsx,1368,"OPM mismatch (calc=100.53, reported=-151.0)"
+DQ-05,WARNING,profitandloss.xlsx,1369,"OPM mismatch (calc=88.62, reported=4069.0)"
+DQ-05,WARNING,profitandloss.xlsx,1370,"OPM mismatch (calc=99.98, reported=2.0)"
+DQ-05,WARNING,profitandloss.xlsx,1371,"OPM mismatch (calc=97.85, reported=558.0)"
+DQ-05,WARNING,profitandloss.xlsx,1372,"OPM mismatch (calc=88.02, reported=6521.0)"
+DQ-05,WARNING,profitandloss.xlsx,1373,"OPM mismatch (calc=76.30, reported=16331.0)"
+DQ-05,WARNING,profitandloss.xlsx,1374,"OPM mismatch (calc=79.20, reported=15908.0)"
+DQ-06,CRITICAL,profitandloss.xlsx,86,Sales must be positive
+DQ-07,WARNING,cashflow.xlsx,1167,Net cash mismatch (diff=660.00)
+DQ-08,WARNING,profitandloss.xlsx,99,Unusual tax rate (-64.0%)
+DQ-08,WARNING,profitandloss.xlsx,111,Unusual tax rate (-75.0%)
+DQ-08,WARNING,profitandloss.xlsx,112,Unusual tax rate (-35.0%)
+DQ-08,WARNING,profitandloss.xlsx,113,Unusual tax rate (-19.0%)
+DQ-08,WARNING,profitandloss.xlsx,147,Unusual tax rate (-79.0%)
+DQ-08,WARNING,profitandloss.xlsx,149,Unusual tax rate (-47.0%)
+DQ-08,WARNING,profitandloss.xlsx,150,Unusual tax rate (-1.0%)
+DQ-08,WARNING,profitandloss.xlsx,156,Unusual tax rate (-40.0%)
+DQ-08,WARNING,profitandloss.xlsx,165,Unusual tax rate (-2.0%)
+DQ-08,WARNING,profitandloss.xlsx,177,Unusual tax rate (65.0%)
+DQ-08,WARNING,profitandloss.xlsx,224,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,226,Unusual tax rate (67.0%)
+DQ-08,WARNING,profitandloss.xlsx,272,Unusual tax rate (-19.0%)
+DQ-08,WARNING,profitandloss.xlsx,274,Unusual tax rate (-9.0%)
+DQ-08,WARNING,profitandloss.xlsx,276,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,277,Unusual tax rate (77.0%)
+DQ-08,WARNING,profitandloss.xlsx,282,Unusual tax rate (53.0%)
+DQ-08,WARNING,profitandloss.xlsx,283,Unusual tax rate (62.0%)
+DQ-08,WARNING,profitandloss.xlsx,284,Unusual tax rate (52.0%)
+DQ-08,WARNING,profitandloss.xlsx,288,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,289,Unusual tax rate (-28.0%)
+DQ-08,WARNING,profitandloss.xlsx,290,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,311,Unusual tax rate (-39.0%)
+DQ-08,WARNING,profitandloss.xlsx,313,Unusual tax rate (64.0%)
+DQ-08,WARNING,profitandloss.xlsx,315,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,316,Unusual tax rate (-25.0%)
+DQ-08,WARNING,profitandloss.xlsx,319,Unusual tax rate (-16.0%)
+DQ-08,WARNING,profitandloss.xlsx,363,Unusual tax rate (-13.0%)
+DQ-08,WARNING,profitandloss.xlsx,365,Unusual tax rate (-36.0%)
+DQ-08,WARNING,profitandloss.xlsx,366,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,439,Unusual tax rate (-16.0%)
+DQ-08,WARNING,profitandloss.xlsx,441,Unusual tax rate (55.0%)
+DQ-08,WARNING,profitandloss.xlsx,445,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,471,Unusual tax rate (-7.0%)
+DQ-08,WARNING,profitandloss.xlsx,509,Unusual tax rate (-12.0%)
+DQ-08,WARNING,profitandloss.xlsx,514,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,523,Unusual tax rate (-1.0%)
+DQ-08,WARNING,profitandloss.xlsx,592,Unusual tax rate (-61.0%)
+DQ-08,WARNING,profitandloss.xlsx,608,Unusual tax rate (75.0%)
+DQ-08,WARNING,profitandloss.xlsx,609,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,730,Unusual tax rate (-74.0%)
+DQ-08,WARNING,profitandloss.xlsx,747,Unusual tax rate (64.0%)
+DQ-08,WARNING,profitandloss.xlsx,748,Unusual tax rate (55.0%)
+DQ-08,WARNING,profitandloss.xlsx,749,Unusual tax rate (60.0%)
+DQ-08,WARNING,profitandloss.xlsx,750,Unusual tax rate (56.0%)
+DQ-08,WARNING,profitandloss.xlsx,751,Unusual tax rate (56.0%)
+DQ-08,WARNING,profitandloss.xlsx,775,Unusual tax rate (-6.0%)
+DQ-08,WARNING,profitandloss.xlsx,776,Unusual tax rate (-22.0%)
+DQ-08,WARNING,profitandloss.xlsx,777,Unusual tax rate (-17.0%)
+DQ-08,WARNING,profitandloss.xlsx,778,Unusual tax rate (-13.0%)
+DQ-08,WARNING,profitandloss.xlsx,779,Unusual tax rate (-14.0%)
+DQ-08,WARNING,profitandloss.xlsx,794,Unusual tax rate (75.0%)
+DQ-08,WARNING,profitandloss.xlsx,803,Unusual tax rate (70.0%)
+DQ-08,WARNING,profitandloss.xlsx,805,Unusual tax rate (-80.0%)
+DQ-08,WARNING,profitandloss.xlsx,809,Unusual tax rate (-30.0%)
+DQ-08,WARNING,profitandloss.xlsx,828,Unusual tax rate (68.0%)
+DQ-08,WARNING,profitandloss.xlsx,829,Unusual tax rate (80.0%)
+DQ-08,WARNING,profitandloss.xlsx,830,Unusual tax rate (76.0%)
+DQ-08,WARNING,profitandloss.xlsx,831,Unusual tax rate (66.0%)
+DQ-08,WARNING,profitandloss.xlsx,843,Unusual tax rate (-44.0%)
+DQ-08,WARNING,profitandloss.xlsx,845,Unusual tax rate (-8.0%)
+DQ-08,WARNING,profitandloss.xlsx,881,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,882,Unusual tax rate (52.0%)
+DQ-08,WARNING,profitandloss.xlsx,907,Unusual tax rate (-5.0%)
+DQ-08,WARNING,profitandloss.xlsx,915,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,917,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,920,Unusual tax rate (95.0%)
+DQ-08,WARNING,profitandloss.xlsx,923,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,946,Unusual tax rate (-2.0%)
+DQ-08,WARNING,profitandloss.xlsx,948,Unusual tax rate (-17.0%)
+DQ-08,WARNING,profitandloss.xlsx,955,Unusual tax rate (-2.0%)
+DQ-08,WARNING,profitandloss.xlsx,958,Unusual tax rate (-25.0%)
+DQ-08,WARNING,profitandloss.xlsx,982,Unusual tax rate (58.0%)
+DQ-08,WARNING,profitandloss.xlsx,1007,Unusual tax rate (-31.0%)
+DQ-08,WARNING,profitandloss.xlsx,1009,Unusual tax rate (-37.0%)
+DQ-08,WARNING,profitandloss.xlsx,1010,Unusual tax rate (-35.0%)
+DQ-08,WARNING,profitandloss.xlsx,1011,Unusual tax rate (56.0%)
+DQ-08,WARNING,profitandloss.xlsx,1023,Unusual tax rate (-10.0%)
+DQ-08,WARNING,profitandloss.xlsx,1073,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1074,Unusual tax rate (-66.0%)
+DQ-08,WARNING,profitandloss.xlsx,1084,Unusual tax rate (-6.0%)
+DQ-08,WARNING,profitandloss.xlsx,1136,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1152,Unusual tax rate (-8.0%)
+DQ-08,WARNING,profitandloss.xlsx,1155,Unusual tax rate (60.0%)
+DQ-08,WARNING,profitandloss.xlsx,1157,Unusual tax rate (-14.0%)
+DQ-08,WARNING,profitandloss.xlsx,1159,Unusual tax rate (92.0%)
+DQ-08,WARNING,profitandloss.xlsx,1160,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1161,Unusual tax rate (72.0%)
+DQ-08,WARNING,profitandloss.xlsx,1162,Unusual tax rate (53.0%)
+DQ-08,WARNING,profitandloss.xlsx,1172,Unusual tax rate (78.0%)
+DQ-08,WARNING,profitandloss.xlsx,1174,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1175,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1176,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1179,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1182,Unusual tax rate (56.0%)
+DQ-08,WARNING,profitandloss.xlsx,1183,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1237,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1238,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1245,Unusual tax rate (-12.0%)
+DQ-08,WARNING,profitandloss.xlsx,1246,Unusual tax rate (69.0%)
+DQ-08,WARNING,profitandloss.xlsx,1270,Unusual tax rate (-11.0%)
+DQ-08,WARNING,profitandloss.xlsx,1280,Unusual tax rate (-58.0%)
+DQ-08,WARNING,profitandloss.xlsx,1281,Unusual tax rate (-21.0%)
+DQ-08,WARNING,profitandloss.xlsx,1282,Unusual tax rate (-25.0%)
+DQ-08,WARNING,profitandloss.xlsx,1283,Unusual tax rate (-27.0%)
+DQ-08,WARNING,profitandloss.xlsx,1284,Unusual tax rate (-22.0%)
+DQ-08,WARNING,profitandloss.xlsx,1289,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1292,Unusual tax rate (61.0%)
+DQ-08,WARNING,profitandloss.xlsx,1302,Unusual tax rate (-20.0%)
+DQ-08,WARNING,profitandloss.xlsx,1303,Unusual tax rate (-11.0%)
+DQ-08,WARNING,profitandloss.xlsx,1304,Unusual tax rate (99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1315,Unusual tax rate (-25.0%)
+DQ-08,WARNING,profitandloss.xlsx,1316,Unusual tax rate (-9.0%)
+DQ-08,WARNING,profitandloss.xlsx,1318,Unusual tax rate (-37.0%)
+DQ-08,WARNING,profitandloss.xlsx,1322,Unusual tax rate (-43.0%)
+DQ-08,WARNING,profitandloss.xlsx,1326,Unusual tax rate (63.0%)
+DQ-08,WARNING,profitandloss.xlsx,1346,Unusual tax rate (-4.0%)
+DQ-08,WARNING,profitandloss.xlsx,1347,Unusual tax rate (-21.0%)
+DQ-08,WARNING,profitandloss.xlsx,1368,Unusual tax rate (-99.0%)
+DQ-08,WARNING,profitandloss.xlsx,1369,Unusual tax rate (-10.0%)
+DQ-08,WARNING,profitandloss.xlsx,1373,Unusual tax rate (-2.0%)
+DQ-09,WARNING,profitandloss.xlsx,167,Dividend payout exceeds 100% (151.0%)
+DQ-09,WARNING,profitandloss.xlsx,287,Dividend payout exceeds 100% (194.0%)
+DQ-09,WARNING,profitandloss.xlsx,288,Dividend payout exceeds 100% (244.0%)
+DQ-09,WARNING,profitandloss.xlsx,313,Dividend payout exceeds 100% (151.0%)
+DQ-09,WARNING,profitandloss.xlsx,341,Dividend payout exceeds 100% (106.0%)
+DQ-09,WARNING,profitandloss.xlsx,342,Dividend payout exceeds 100% (102.0%)
+DQ-09,WARNING,profitandloss.xlsx,355,Dividend payout exceeds 100% (204.0%)
+DQ-09,WARNING,profitandloss.xlsx,400,Dividend payout exceeds 100% (121.0%)
+DQ-09,WARNING,profitandloss.xlsx,402,Dividend payout exceeds 100% (121.0%)
+DQ-09,WARNING,profitandloss.xlsx,403,Dividend payout exceeds 100% (133.0%)
+DQ-09,WARNING,profitandloss.xlsx,404,Dividend payout exceeds 100% (146.0%)
+DQ-09,WARNING,profitandloss.xlsx,441,Dividend payout exceeds 100% (117.0%)
+DQ-09,WARNING,profitandloss.xlsx,619,Dividend payout exceeds 100% (104.0%)
+DQ-09,WARNING,profitandloss.xlsx,627,Dividend payout exceeds 100% (119.0%)
+DQ-09,WARNING,profitandloss.xlsx,768,Dividend payout exceeds 100% (101.0%)
+DQ-09,WARNING,profitandloss.xlsx,881,Dividend payout exceeds 100% (205.0%)
+DQ-09,WARNING,profitandloss.xlsx,915,Dividend payout exceeds 100% (150.0%)
+DQ-09,WARNING,profitandloss.xlsx,932,Dividend payout exceeds 100% (168.0%)
+DQ-09,WARNING,profitandloss.xlsx,1073,Dividend payout exceeds 100% (859.0%)
+DQ-09,WARNING,profitandloss.xlsx,1161,Dividend payout exceeds 100% (210.0%)
+DQ-09,WARNING,profitandloss.xlsx,1209,Dividend payout exceeds 100% (150.0%)
+DQ-09,WARNING,profitandloss.xlsx,1233,Dividend payout exceeds 100% (105.0%)
+DQ-09,WARNING,profitandloss.xlsx,1325,Dividend payout exceeds 100% (357.0%)
+DQ-09,WARNING,profitandloss.xlsx,1326,Dividend payout exceeds 100% (259.0%)
+DQ-09,WARNING,profitandloss.xlsx,1368,Dividend payout exceeds 100% (123.0%)
+DQ-10,WARNING,documents.xlsx,26,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,27,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,28,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,29,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,30,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,31,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,32,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,56,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,57,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,58,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,59,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,60,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,61,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,62,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,63,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,64,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,70,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,71,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,72,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,74,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,75,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,76,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,77,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,79,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,80,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,90,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,91,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,92,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,94,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,95,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,96,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,107,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,108,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,109,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,111,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,112,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,118,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,122,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,127,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,128,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,140,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,141,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,143,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,144,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,151,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,152,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,153,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,154,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,155,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,156,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,157,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,158,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,159,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,160,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,175,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,176,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,187,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,191,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,192,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,207,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,208,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,223,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,224,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,239,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,240,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,351,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,352,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,367,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,368,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,378,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,383,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,384,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,399,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,400,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,415,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,431,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,432,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,447,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,448,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,457,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,458,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,459,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,460,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,461,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,462,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,463,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,464,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,478,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,479,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,480,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,495,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,496,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,511,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,512,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,527,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,528,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,543,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,544,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,561,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,574,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,575,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,589,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,590,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,591,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,603,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,605,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,606,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,607,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,620,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,621,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,622,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,623,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,624,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,640,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,641,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,656,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,657,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,672,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,673,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,689,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,705,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,719,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,720,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,721,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,731,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,732,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,733,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,734,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,735,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,736,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,737,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,752,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,753,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,768,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,769,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,770,Invalid URL: bseindia.com/xml-data/corpfiling/AttachHis/24a0940c-fa5a-4e36-a404-9dab3637ea0c.pdf
+DQ-10,WARNING,documents.xlsx,771,Invalid URL: bseindia.com/xml-data/corpfiling/AttachHis//ae413f27-7b30-4cdb-8f1b-8d82e5914e54.pdf
+DQ-10,WARNING,documents.xlsx,784,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,785,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,791,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,792,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,793,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,794,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,795,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,796,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,797,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,798,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,799,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,800,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,801,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,806,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,807,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,808,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,809,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,810,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,811,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,812,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,813,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,814,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,815,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,816,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,817,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,851,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,852,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,853,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,854,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,855,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,856,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,857,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,858,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,859,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,860,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,861,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,862,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,863,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,864,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,865,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,879,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,880,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,881,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,896,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,897,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,899,Invalid URL: bseindia.com/xml-data/corpfiling/AttachHis//b9e0c871-3353-4ef4-855e-069bcfd848e1.pdf
+DQ-10,WARNING,documents.xlsx,900,Invalid URL: bseindia.com/bseplus/AnnualReport/500247/73932500247.pdf
+DQ-10,WARNING,documents.xlsx,901,Invalid URL: bseindia.com/bseplus/AnnualReport/500247/69160500247.pdf
+DQ-10,WARNING,documents.xlsx,905,Invalid URL: bseindia.com/bseplus/AnnualReport/500247/5002470317.pdf
+DQ-10,WARNING,documents.xlsx,906,Invalid URL: 5002470316.pdf
+DQ-10,WARNING,documents.xlsx,907,Invalid URL: 5002470315.pdf
+DQ-10,WARNING,documents.xlsx,909,Invalid URL: untitled
+DQ-10,WARNING,documents.xlsx,910,Invalid URL: bseindia.com/bseplus/AnnualReport/500247/5002470312.pdf
+DQ-10,WARNING,documents.xlsx,911,Invalid URL: 5002470311.pdf
+DQ-10,WARNING,documents.xlsx,912,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,913,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,920,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,921,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,922,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,923,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,924,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,925,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,926,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,927,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,928,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,929,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,934,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,935,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,936,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,937,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,938,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,939,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,940,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,941,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,942,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,943,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,944,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,945,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,960,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,961,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,970,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,971,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,972,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,973,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,974,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,975,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,976,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,977,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,992,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,993,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1008,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1009,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1024,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1025,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1040,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1041,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1072,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1073,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1088,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1089,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1103,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1104,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1105,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1120,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1121,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1135,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1136,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1137,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1152,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1153,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1168,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1169,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1183,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1184,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1185,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1199,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1200,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1201,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1209,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1210,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1211,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1212,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1213,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1214,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1215,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1216,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1217,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1233,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1247,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1248,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1249,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1263,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1264,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1265,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1280,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1281,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1312,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1313,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1328,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1329,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1344,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1345,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1360,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1361,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1376,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1377,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1390,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1391,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1392,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1393,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1407,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1408,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1409,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1424,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1425,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1440,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1441,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1456,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1457,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1471,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1472,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1473,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1488,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1489,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1503,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1504,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1505,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1506,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1515,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1516,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1517,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1518,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1519,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1520,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1521,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1536,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1537,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1552,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1553,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1557,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1558,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1559,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1560,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1561,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1562,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1563,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1564,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1565,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1566,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1567,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1568,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1569,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1584,Invalid URL: Null
+DQ-10,WARNING,documents.xlsx,1585,Invalid URL: Null
+DQ-11,WARNING,profitandloss.xlsx,87,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,111,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,114,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,881,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,915,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1073,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1136,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1160,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1175,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1303,EPS sign does not match net profit sign
+DQ-11,WARNING,profitandloss.xlsx,1304,EPS sign does not match net profit sign
+DQ-12,WARNING,financial_ratios.xlsx,22,Borrowings vs total_debt mismatch (38.33%)
+DQ-12,WARNING,financial_ratios.xlsx,23,Borrowings vs total_debt mismatch (38.33%)
+DQ-12,WARNING,financial_ratios.xlsx,113,Borrowings vs total_debt mismatch (27.65%)
+DQ-12,WARNING,financial_ratios.xlsx,160,Borrowings vs total_debt mismatch (63.55%)
+DQ-12,WARNING,financial_ratios.xlsx,197,Borrowings vs total_debt mismatch (34.04%)
+DQ-12,WARNING,financial_ratios.xlsx,243,Borrowings vs total_debt mismatch (44.87%)
+DQ-12,WARNING,financial_ratios.xlsx,267,Borrowings vs total_debt mismatch (25.81%)
+DQ-12,WARNING,financial_ratios.xlsx,291,Borrowings vs total_debt mismatch (25.02%)
+DQ-12,WARNING,financial_ratios.xlsx,327,Borrowings vs total_debt mismatch (21.26%)
+DQ-12,WARNING,financial_ratios.xlsx,351,Borrowings vs total_debt mismatch (22.09%)
+DQ-12,WARNING,financial_ratios.xlsx,363,Borrowings vs total_debt mismatch (62.50%)
+DQ-12,WARNING,financial_ratios.xlsx,399,Borrowings vs total_debt mismatch (58.76%)
+DQ-12,WARNING,financial_ratios.xlsx,619,Borrowings vs total_debt mismatch (42.86%)
+DQ-12,WARNING,financial_ratios.xlsx,696,Borrowings vs total_debt mismatch (100.00%)
+DQ-12,WARNING,financial_ratios.xlsx,753,Borrowings vs total_debt mismatch (24.68%)
+DQ-12,WARNING,financial_ratios.xlsx,765,Borrowings vs total_debt mismatch (21.62%)
+DQ-12,WARNING,financial_ratios.xlsx,825,Borrowings vs total_debt mismatch (20.01%)
+DQ-12,WARNING,financial_ratios.xlsx,957,Borrowings vs total_debt mismatch (28.38%)
+DQ-12,WARNING,financial_ratios.xlsx,1016,Borrowings vs total_debt mismatch (27.29%)
+DQ-12,WARNING,financial_ratios.xlsx,1099,Borrowings vs total_debt mismatch (24.67%)
+DQ-12,WARNING,financial_ratios.xlsx,1112,Borrowings vs total_debt mismatch (28.27%)
+DQ-12,WARNING,financial_ratios.xlsx,1124,Borrowings vs total_debt mismatch (28.58%)
+DQ-12,WARNING,financial_ratios.xlsx,1148,Borrowings vs total_debt mismatch (77.89%)
+DQ-12,WARNING,financial_ratios.xlsx,1160,Borrowings vs total_debt mismatch (32.78%)
+DQ-13,WARNING,profitandloss.xlsx,JIOFIN,Only 3 year(s) of data (min 5)

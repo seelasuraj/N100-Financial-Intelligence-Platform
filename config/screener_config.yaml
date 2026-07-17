@@ -1,0 +1,11 @@
+﻿presets:
+  quality_compounder:
+    return_on_equity_pct_min: 15.0
+    debt_to_equity_max: 1.0
+    free_cash_flow_cr_min: 0.0
+  value_pick:
+    return_on_equity_pct_min: 10.0
+    debt_to_equity_max: 2.0
+  growth_accelerator:
+    return_on_equity_pct_min: 12.0
+    debt_to_equity_max: 1.5

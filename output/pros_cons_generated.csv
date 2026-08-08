@@ -1,0 +1,283 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ABB,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ABB,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+ABB,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ADANIENSOL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ADANIENSOL,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ADANIENSOL,con,C1,Elevated debt-to-equity ratio of 2.93 warrants financial leverage monitoring.,92
+ADANIENSOL,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+ADANIENT,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ADANIENT,con,C1,Elevated debt-to-equity ratio of 1.67 warrants financial leverage monitoring.,92
+ADANIENT,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+ADANIENT,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+ADANIGREEN,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ADANIGREEN,con,C1,Elevated debt-to-equity ratio of 6.60 warrants financial leverage monitoring.,92
+ADANIGREEN,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+ADANIPORTS,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ADANIPORTS,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ADANIPORTS,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ADANIPOWER,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ADANIPOWER,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ADANIPOWER,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ADANIPOWER,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+AMBUJACEM,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+AMBUJACEM,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+AMBUJACEM,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+APOLLOHOSP,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+APOLLOHOSP,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+APOLLOHOSP,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ASIANPAINT,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ASIANPAINT,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ASIANPAINT,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ASIANPAINT,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+AXISBANK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+AXISBANK,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BAJAJ-AUTO,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BAJAJ-AUTO,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BAJAJ-AUTO,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+BAJAJFINSV,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BAJAJFINSV,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+BAJAJFINSV,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BAJAJHLDNG,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BAJAJHLDNG,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+BAJAJHLDNG,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+BAJAJHLDNG,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+BAJFINANCE,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+BAJFINANCE,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BANKBARODA,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+BANKBARODA,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BEL,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BEL,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BHARTIARTL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BHARTIARTL,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+BHARTIARTL,con,C1,Elevated debt-to-equity ratio of 2.61 warrants financial leverage monitoring.,92
+BHEL,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+BHEL,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+BHEL,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+BHEL,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+BOSCHLTD,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BOSCHLTD,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BOSCHLTD,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+BOSCHLTD,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+BPCL,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BPCL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BPCL,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+BRITANNIA,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BRITANNIA,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+BRITANNIA,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+CANBK,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+CANBK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+CANBK,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+CHOLAFIN,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+CHOLAFIN,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+CIPLA,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+CIPLA,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+CIPLA,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+COALINDIA,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+COALINDIA,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+COALINDIA,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+DABUR,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+DABUR,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+DIVISLAB,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+DIVISLAB,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+DIVISLAB,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+DLF,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+DLF,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+DLF,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+DMART,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+DMART,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+DMART,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+DMART,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+DRREDDY,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+DRREDDY,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+DRREDDY,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+EICHERMOT,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+EICHERMOT,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+EICHERMOT,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+EICHERMOT,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+GAIL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+GAIL,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+GODREJCP,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+GODREJCP,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+GODREJCP,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+GRASIM,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+GRASIM,con,C1,Elevated debt-to-equity ratio of 1.55 warrants financial leverage monitoring.,92
+GRASIM,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+HAL,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HAL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HAL,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+HAVELLS,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HAVELLS,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+HAVELLS,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+HAVELLS,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+HCLTECH,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HCLTECH,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HCLTECH,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+HCLTECH,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+HDFCBANK,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HDFCBANK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+HDFCBANK,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+HDFCLIFE,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+HDFCLIFE,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+HEROMOTOCO,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HEROMOTOCO,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HEROMOTOCO,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+HEROMOTOCO,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+HINDALCO,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HINDALCO,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+HINDUNILVR,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HINDUNILVR,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+HINDUNILVR,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+HINDUNILVR,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ICICIBANK,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ICICIBANK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ICICIBANK,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ICICIGI,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ICICIGI,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+ICICIGI,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ICICIGI,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ICICIPRULI,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ICICIPRULI,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+ICICIPRULI,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+INDIGO,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+INDIGO,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+INDIGO,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+INDIGO,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+INDIGO,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+INDUSINDBK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+INDUSINDBK,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+INFY,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+INFY,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+INFY,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+INFY,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+IOC,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+IOC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+IOC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+IRCTC,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+IRCTC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+IRCTC,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+IRCTC,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+IRCTC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+IRFC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+IRFC,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+IRFC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ITC,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ITC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ITC,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+ITC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+JINDALSTEL,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+JINDALSTEL,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+JINDALSTEL,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+JIOFIN,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+JIOFIN,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+JIOFIN,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+JIOFIN,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+JSWENERGY,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+JSWENERGY,con,C1,Elevated debt-to-equity ratio of 1.52 warrants financial leverage monitoring.,92
+JSWENERGY,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+JSWENERGY,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+JSWENERGY,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+JSWSTEEL,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+JSWSTEEL,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+KOTAKBANK,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+KOTAKBANK,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+KOTAKBANK,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+LICI,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+LICI,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+LICI,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+LICI,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+LODHA,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+LODHA,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+LODHA,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+LODHA,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+LT,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+LT,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+LT,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+LTIM,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+LTIM,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+LTIM,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+LTIM,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+M&M,pro,P_DEFAULT,Established market presence within broad industry peer group.,75
+M&M,con,C1,Elevated debt-to-equity ratio of 1.64 warrants financial leverage monitoring.,92
+M&M,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+MARUTI,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+MARUTI,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+MARUTI,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+MOTHERSON,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+MOTHERSON,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+NAUKRI,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+NAUKRI,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+NAUKRI,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+NAUKRI,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+NESTLEIND,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+NESTLEIND,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+NESTLEIND,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+NESTLEIND,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+NHPC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+NHPC,con,C4,Top-line revenue growth lagging inflation signals potential market share contraction.,80
+NTPC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+NTPC,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+NTPC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+ONGC,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+ONGC,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+PFC,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+PFC,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+PIDILITIND,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+PIDILITIND,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+PIDILITIND,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+PIDILITIND,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+PNB,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+PNB,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+PNB,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+POWERGRID,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+POWERGRID,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+RECLTD,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+RECLTD,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+RECLTD,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+RELIANCE,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+RELIANCE,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+SBILIFE,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+SBILIFE,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+SBILIFE,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+SHREECEM,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+SHREECEM,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+SHRIRAMFIN,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+SHRIRAMFIN,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88
+SIEMENS,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+SIEMENS,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+SIEMENS,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+SUNPHARMA,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+SUNPHARMA,pro,P3,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,98
+SUNPHARMA,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+TATACONSUM,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TATACONSUM,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+TATACONSUM,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+TATAMOTORS,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TATAMOTORS,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TATAMOTORS,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+TATAPOWER,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TATAPOWER,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+TATAPOWER,con,C1,Elevated debt-to-equity ratio of 1.66 warrants financial leverage monitoring.,92
+TATASTEEL,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TATASTEEL,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+TCS,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TCS,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TCS,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+TECHM,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TECHM,con,C3,Sub-par return on equity below 10% indicates constrained profitability.,85
+TITAN,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TITAN,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TITAN,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+TITAN,con,C1,Elevated debt-to-equity ratio of 1.65 warrants financial leverage monitoring.,92
+TORNTPHARM,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TORNTPHARM,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TORNTPHARM,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+TRENT,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TRENT,pro,P2,Strong free cash flow generation signals healthy underlying business fundamentals.,90
+TRENT,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+TRENT,con,C_DEFAULT,Subject to sector-wide cyclical demand and macroeconomic headwinds.,70
+TVSMOTOR,pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TVSMOTOR,pro,P4,Revenue growing at a solid multi-year CAGR reflects strong market demand momentum.,85
+TVSMOTOR,con,C1,Elevated debt-to-equity ratio of 3.83 warrants financial leverage monitoring.,92
+TVSMOTOR,con,C2,Negative free cash flow raises concerns regarding working capital & cash conversion efficiency.,88

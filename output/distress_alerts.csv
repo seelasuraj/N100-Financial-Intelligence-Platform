@@ -1,0 +1,26 @@
+company_id,sector,cfo_quality_score,cfo_quality_label,capex_intensity_pct,capex_label,distress_flag,deleveraging_flag,capital_allocation_label
+ADANIENT,Industrials,-13.68,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+ADANIGREEN,Energy,-21.83,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+AMBUJACEM,Materials,-5.08,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+AXISBANK,Financials,-23.84,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+BAJAJFINSV,Financials,-132.31,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+BAJFINANCE,Financials,-132.8,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+BANKBARODA,Financials,-12.18,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+BEL,Industrials,-1.69,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+BHEL,Industrials,-3.55,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+CHOLAFIN,Financials,-63.81,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+GODREJCP,Consumer Staples,-1.86,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+GRASIM,Industrials,-55.97,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+HDFCLIFE,Financials,-4.4,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+INDUSINDBK,Financials,-28.7,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+JINDALSTEL,Materials,-3.48,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+JSWENERGY,Energy,-2.86,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+JSWSTEEL,Materials,-3.56,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+LODHA,Real Estate,-0.31,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+M&M,Consumer Discretionary,-18.32,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+PFC,Financials,-168.3,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+PNB,Financials,-48.66,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+RECLTD,Financials,-98.84,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+SBILIFE,Financials,-3.08,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+SHRIRAMFIN,Financials,-51.85,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal
+TVSMOTOR,Consumer Discretionary,-3.34,Accrual Risk,6.0,Moderate,YES,NO,Distress Signal

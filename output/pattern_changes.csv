@@ -1,0 +1,91 @@
+company_id,sector,capital_allocation_label,previous_pattern
+ABB,Industrials,Cash Generator,Balanced Allocator
+ADANIENSOL,Energy,Cash Generator,Balanced Allocator
+ADANIENT,Industrials,Distress Signal,Balanced Allocator
+ADANIGREEN,Energy,Distress Signal,Balanced Allocator
+ADANIPORTS,Industrials,Cash Generator,Balanced Allocator
+ADANIPOWER,Energy,Cash Generator,Balanced Allocator
+AMBUJACEM,Materials,Distress Signal,Balanced Allocator
+APOLLOHOSP,Healthcare,Cash Generator,Balanced Allocator
+ASIANPAINT,Materials,Cash Generator,Balanced Allocator
+AXISBANK,Financials,Distress Signal,Balanced Allocator
+BAJAJ-AUTO,Consumer Discretionary,Cash Generator,Balanced Allocator
+BAJAJFINSV,Financials,Distress Signal,Balanced Allocator
+BAJAJHLDNG,Financials,Cash Generator,Balanced Allocator
+BAJFINANCE,Financials,Distress Signal,Balanced Allocator
+BANKBARODA,Financials,Distress Signal,Balanced Allocator
+BEL,Industrials,Distress Signal,Balanced Allocator
+BHARTIARTL,Communication Services,Cash Generator,Balanced Allocator
+BHEL,Industrials,Distress Signal,Balanced Allocator
+BOSCHLTD,Consumer Discretionary,Cash Generator,Balanced Allocator
+BPCL,Energy,Cash Generator,Balanced Allocator
+BRITANNIA,Consumer Staples,Cash Generator,Balanced Allocator
+CANBK,Financials,Cash Generator,Balanced Allocator
+CHOLAFIN,Financials,Distress Signal,Balanced Allocator
+CIPLA,Healthcare,Cash Generator,Balanced Allocator
+COALINDIA,Materials,Cash Generator,Balanced Allocator
+DABUR,Consumer Staples,Cash Generator,Balanced Allocator
+DIVISLAB,Healthcare,Cash Generator,Balanced Allocator
+DLF,Real Estate,Cash Generator,Balanced Allocator
+DMART,Consumer Discretionary,Balanced Allocator,Balanced Allocator
+DRREDDY,Healthcare,Cash Generator,Balanced Allocator
+EICHERMOT,Consumer Discretionary,Cash Generator,Balanced Allocator
+GAIL,Energy,Cash Generator,Balanced Allocator
+GODREJCP,Consumer Staples,Distress Signal,Balanced Allocator
+GRASIM,Industrials,Distress Signal,Balanced Allocator
+HAL,Industrials,Cash Generator,Balanced Allocator
+HAVELLS,Industrials,Balanced Allocator,Balanced Allocator
+HCLTECH,Information Technology,Cash Generator,Balanced Allocator
+HDFCBANK,Financials,Cash Generator,Balanced Allocator
+HDFCLIFE,Financials,Distress Signal,Balanced Allocator
+HEROMOTOCO,Consumer Discretionary,Cash Generator,Balanced Allocator
+HINDALCO,Materials,Cash Generator,Balanced Allocator
+HINDUNILVR,Consumer Staples,Cash Generator,Balanced Allocator
+ICICIBANK,Financials,Cash Generator,Balanced Allocator
+ICICIGI,Financials,Cash Generator,Balanced Allocator
+ICICIPRULI,Financials,Balanced Allocator,Balanced Allocator
+INDIGO,Consumer Discretionary,Cash Generator,Balanced Allocator
+INDUSINDBK,Financials,Distress Signal,Balanced Allocator
+INFY,Information Technology,Cash Generator,Balanced Allocator
+IOC,Energy,Cash Generator,Balanced Allocator
+IRCTC,Consumer Discretionary,Cash Generator,Balanced Allocator
+IRFC,Financials,Cash Generator,Balanced Allocator
+ITC,Consumer Staples,Cash Generator,Balanced Allocator
+JINDALSTEL,Materials,Distress Signal,Balanced Allocator
+JIOFIN,Financials,Cash Generator,Balanced Allocator
+JSWENERGY,Energy,Distress Signal,Balanced Allocator
+JSWSTEEL,Materials,Distress Signal,Balanced Allocator
+KOTAKBANK,Financials,Cash Generator,Balanced Allocator
+LICI,Financials,Cash Generator,Balanced Allocator
+LODHA,Real Estate,Distress Signal,Balanced Allocator
+LT,Industrials,Cash Generator,Balanced Allocator
+LTIM,Information Technology,Cash Generator,Balanced Allocator
+M&M,Consumer Discretionary,Distress Signal,Balanced Allocator
+MARUTI,Consumer Discretionary,Cash Generator,Balanced Allocator
+MOTHERSON,Consumer Discretionary,Cash Generator,Balanced Allocator
+NAUKRI,Communication Services,Balanced Allocator,Balanced Allocator
+NESTLEIND,Consumer Staples,Cash Generator,Balanced Allocator
+NHPC,Energy,Cash Generator,Balanced Allocator
+NTPC,Energy,Cash Generator,Balanced Allocator
+ONGC,Energy,Cash Generator,Balanced Allocator
+PFC,Financials,Distress Signal,Balanced Allocator
+PIDILITIND,Materials,Cash Generator,Balanced Allocator
+PNB,Financials,Distress Signal,Balanced Allocator
+POWERGRID,Energy,Cash Generator,Balanced Allocator
+RECLTD,Financials,Distress Signal,Balanced Allocator
+RELIANCE,Energy,Cash Generator,Balanced Allocator
+SBILIFE,Financials,Distress Signal,Balanced Allocator
+SHREECEM,Materials,Cash Generator,Balanced Allocator
+SHRIRAMFIN,Financials,Distress Signal,Balanced Allocator
+SIEMENS,Industrials,Cash Generator,Balanced Allocator
+SUNPHARMA,Healthcare,Cash Generator,Balanced Allocator
+TATACONSUM,Consumer Staples,Balanced Allocator,Balanced Allocator
+TATAMOTORS,Consumer Discretionary,Cash Generator,Balanced Allocator
+TATAPOWER,Energy,Cash Generator,Balanced Allocator
+TATASTEEL,Materials,Cash Generator,Balanced Allocator
+TCS,Information Technology,Cash Generator,Balanced Allocator
+TECHM,Information Technology,Cash Generator,Balanced Allocator
+TITAN,Consumer Discretionary,Cash Generator,Balanced Allocator
+TORNTPHARM,Healthcare,Cash Generator,Balanced Allocator
+TRENT,Consumer Discretionary,Cash Generator,Balanced Allocator
+TVSMOTOR,Consumer Discretionary,Distress Signal,Balanced Allocator

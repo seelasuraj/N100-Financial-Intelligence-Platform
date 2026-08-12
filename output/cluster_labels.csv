@@ -1,0 +1,91 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,0,High-Quality Compounders,0.2727
+ADANIENSOL,0,High-Quality Compounders,0.078
+ADANIENT,0,High-Quality Compounders,1.1896
+ADANIGREEN,4,Distressed or Turnaround,0.2453
+ADANIPORTS,4,Distressed or Turnaround,0.7937
+ADANIPOWER,0,High-Quality Compounders,0.3497
+AMBUJACEM,0,High-Quality Compounders,0.3046
+APOLLOHOSP,0,High-Quality Compounders,0.1469
+ASIANPAINT,0,High-Quality Compounders,0.1665
+AXISBANK,0,High-Quality Compounders,1.4304
+BAJAJ-AUTO,0,High-Quality Compounders,0.1461
+BAJAJFINSV,0,High-Quality Compounders,1.2052
+BAJAJHLDNG,4,Distressed or Turnaround,0.4963
+BAJFINANCE,0,High-Quality Compounders,1.2953
+BANKBARODA,0,High-Quality Compounders,3.6989
+BEL,2,Value Cyclicals,1.5046
+BHARTIARTL,0,High-Quality Compounders,0.7175
+BHEL,0,High-Quality Compounders,0.1108
+BOSCHLTD,0,High-Quality Compounders,0.1597
+BPCL,0,High-Quality Compounders,0.6996
+BRITANNIA,0,High-Quality Compounders,0.4591
+CANBK,0,High-Quality Compounders,1.2724
+CHOLAFIN,0,High-Quality Compounders,0.685
+CIPLA,4,Distressed or Turnaround,0.3043
+COALINDIA,4,Distressed or Turnaround,1.2176
+DABUR,0,High-Quality Compounders,0.1384
+DIVISLAB,0,High-Quality Compounders,0.6396
+DLF,0,High-Quality Compounders,0.8052
+DMART,0,High-Quality Compounders,0.471
+DRREDDY,0,High-Quality Compounders,0.1068
+EICHERMOT,0,High-Quality Compounders,0.4006
+GAIL,0,High-Quality Compounders,0.3879
+GODREJCP,0,High-Quality Compounders,0.1568
+GRASIM,0,High-Quality Compounders,0.254
+HAL,0,High-Quality Compounders,0.8827
+HAVELLS,0,High-Quality Compounders,0.3715
+HCLTECH,0,High-Quality Compounders,0.3488
+HDFCBANK,0,High-Quality Compounders,1.2451
+HDFCLIFE,4,Distressed or Turnaround,0.5586
+HEROMOTOCO,4,Distressed or Turnaround,0.2779
+HINDALCO,3,Emerging Growth,0.9835
+HINDUNILVR,4,Distressed or Turnaround,0.6127
+ICICIBANK,4,Distressed or Turnaround,0.4447
+ICICIGI,4,Distressed or Turnaround,0.8067
+ICICIPRULI,4,Distressed or Turnaround,0.5473
+INDIGO,2,Value Cyclicals,1.5046
+INDUSINDBK,0,High-Quality Compounders,0.3559
+INFY,0,High-Quality Compounders,0.7752
+IOC,0,High-Quality Compounders,0.5891
+IRCTC,0,High-Quality Compounders,0.2006
+IRFC,3,Emerging Growth,0.6539
+ITC,0,High-Quality Compounders,0.7507
+JINDALSTEL,0,High-Quality Compounders,1.0658
+JIOFIN,4,Distressed or Turnaround,0.2471
+JSWENERGY,0,High-Quality Compounders,0.4271
+JSWSTEEL,0,High-Quality Compounders,0.1168
+KOTAKBANK,4,Distressed or Turnaround,1.2278
+LICI,1,Defensive Dividend Payers,0.0
+LODHA,0,High-Quality Compounders,0.2297
+LT,0,High-Quality Compounders,1.8493
+LTIM,0,High-Quality Compounders,0.1212
+M&M,0,High-Quality Compounders,0.6711
+MARUTI,0,High-Quality Compounders,0.3813
+MOTHERSON,0,High-Quality Compounders,0.4921
+NAUKRI,0,High-Quality Compounders,0.2119
+NESTLEIND,0,High-Quality Compounders,0.2198
+NHPC,4,Distressed or Turnaround,0.625
+NTPC,0,High-Quality Compounders,0.2081
+ONGC,0,High-Quality Compounders,0.3404
+PFC,3,Emerging Growth,2.1327
+PIDILITIND,0,High-Quality Compounders,0.1778
+PNB,0,High-Quality Compounders,0.7041
+POWERGRID,3,Emerging Growth,0.9955
+RECLTD,3,Emerging Growth,0.7948
+RELIANCE,0,High-Quality Compounders,1.551
+SBILIFE,0,High-Quality Compounders,0.6111
+SHREECEM,0,High-Quality Compounders,0.351
+SHRIRAMFIN,0,High-Quality Compounders,1.4284
+SIEMENS,0,High-Quality Compounders,0.3572
+SUNPHARMA,0,High-Quality Compounders,0.8246
+TATACONSUM,0,High-Quality Compounders,0.3323
+TATAMOTORS,0,High-Quality Compounders,0.2776
+TATAPOWER,0,High-Quality Compounders,0.1719
+TATASTEEL,0,High-Quality Compounders,0.608
+TCS,0,High-Quality Compounders,0.9454
+TECHM,0,High-Quality Compounders,0.066
+TITAN,0,High-Quality Compounders,0.3523
+TORNTPHARM,0,High-Quality Compounders,0.0851
+TRENT,0,High-Quality Compounders,0.6894
+TVSMOTOR,0,High-Quality Compounders,0.4924

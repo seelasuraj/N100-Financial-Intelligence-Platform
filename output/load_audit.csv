@@ -1,0 +1,7 @@
+table_name,rows_loaded,status
+companies,92,SUCCESS
+sectors,92,SUCCESS
+financial_ratios,920,SUCCESS
+profitandloss,920,SUCCESS
+balancesheet,920,SUCCESS
+cashflow,920,SUCCESS

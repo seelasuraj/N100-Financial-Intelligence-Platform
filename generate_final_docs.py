@@ -15,7 +15,7 @@ story = []
 title_style = ParagraphStyle('TitleStyle', parent=styles['Heading1'], fontSize=16, textColor=colors.HexColor('#0F172A'), spaceAfter=8)
 subtitle_style = ParagraphStyle('SubStyle', parent=styles['Normal'], fontSize=10, textColor=colors.HexColor('#475569'), spaceAfter=14)
 
-story.append(Paragraph('NIFTY 100 FINANCIAL PLATFORM — ACCEPTANCE CHECKLIST', title_style))
+story.append(Paragraph('NIFTY 100 FINANCIAL PLATFORM  ACCEPTANCE CHECKLIST', title_style))
 story.append(Paragraph('Day 45 Official Project Verification & Deliverables Sign-Off', subtitle_style))
 
 deliverables_data = [
@@ -82,7 +82,7 @@ pages_data = [
     ('6. Cash Flow Intelligence & NLP Engine', 'Quality Scoring & Anomaly Detection', 'Computes 5-year CFO/PAT quality scores, CapEx intensity ratios, and distress flags (CFO < 0 and CFF > 0). NLP rules auto-generate structured pros and cons with confidence levels.'),
     ('7. Machine Learning Clustering', 'KMeans 5-Archetype Profiling', 'Using StandardScaler and 5-dimensional feature vectors, companies are clustered into 5 distinct investment profiles: High-Quality Compounders, Defensive Dividend Payers, Value Cyclicals, Emerging Growth, and Distressed/Turnaround.'),
     ('8. RESTful API Server & Integration', 'Endpoints & cURL Examples', 'Launch the backend server with: uvicorn src.api.main:app --port 8000.<br/><br/>Key endpoints include /api/v1/health, /api/v1/companies, and /api/v1/screener.'),
-    ('9. Troubleshooting & Production Sign-Off', 'Verification Commands', 'Common Verification Commands:<br/>• PyTest Suite: python -m pytest tests/<br/>• Database Integrity: PRAGMA foreign_key_check;<br/>• API Health: /api/v1/health')
+    ('9. Troubleshooting & Production Sign-Off', 'Verification Commands', 'Common Verification Commands:<br/> PyTest Suite: python -m pytest tests/<br/> Database Integrity: PRAGMA foreign_key_check;<br/> API Health: /api/v1/health')
 ]
 
 for idx, (title, subtitle, content) in enumerate(pages_data):

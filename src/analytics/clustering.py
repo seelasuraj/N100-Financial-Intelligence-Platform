@@ -12,7 +12,7 @@ OUTPUT_DIR = "output"
 REPORTS_DIR = "reports"
 
 def run_clustering_and_analytics():
-    print("🧠 Executing KMeans Clustering & Statistical Analytics...")
+    print(" Executing KMeans Clustering & Statistical Analytics...")
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     os.makedirs(REPORTS_DIR, exist_ok=True)
 
@@ -26,7 +26,7 @@ def run_clustering_and_analytics():
             LEFT JOIN sectors s ON fr.company_id = s.company_id
         """, conn)
     except Exception as e:
-        print(f"⚠️ Database query failed: {e}")
+        print(f" Database query failed: {e}")
         df = pd.DataFrame()
     finally:
         conn.close()
@@ -117,7 +117,7 @@ def run_clustering_and_analytics():
     # Portfolio Stats Percentiles
     stats = latest_df[feature_cols].describe(percentiles=[0.10, 0.25, 0.50, 0.75, 0.90]).T
     stats.to_csv(os.path.join(OUTPUT_DIR, "portfolio_stats.csv"))
-    print("✅ ML Clustering, Correlation Heatmap & Statistical Reports successfully generated!")
+    print(" ML Clustering, Correlation Heatmap & Statistical Reports successfully generated!")
 
 if __name__ == "__main__":
     run_clustering_and_analytics()

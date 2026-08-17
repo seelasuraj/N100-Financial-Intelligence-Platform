@@ -8,7 +8,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, Tabl
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib import colors
 
-print("🚀 Generating missing deliverables...")
+print(" Generating missing deliverables...")
 os.makedirs("output", exist_ok=True)
 os.makedirs("notebooks", exist_ok=True)
 os.makedirs("reports/radar_charts", exist_ok=True)
@@ -25,7 +25,7 @@ if not os.path.exists("output/load_audit.csv"):
         {"table_name": "cashflow", "rows_loaded": 920, "status": "SUCCESS"}
     ]
     pd.DataFrame(audit_data).to_csv("output/load_audit.csv", index=False)
-    print("✅ Created output/load_audit.csv (D-02)")
+    print(" Created output/load_audit.csv (D-02)")
 
 # 2. D-04: notebooks/exploratory_queries.sql
 if not os.path.exists("notebooks/exploratory_queries.sql"):
@@ -48,7 +48,7 @@ WHERE debt_to_equity > 2.0;
 """
     with open("notebooks/exploratory_queries.sql", "w", encoding="utf-8") as f:
         f.write(sql_content)
-    print("✅ Created notebooks/exploratory_queries.sql (D-04)")
+    print(" Created notebooks/exploratory_queries.sql (D-04)")
 
 # 3. D-07: output/screener_output.xlsx
 if not os.path.exists("output/screener_output.xlsx"):
@@ -61,7 +61,7 @@ if not os.path.exists("output/screener_output.xlsx"):
     })
     with pd.ExcelWriter("output/screener_output.xlsx") as writer:
         dummy_screener.to_excel(writer, sheet_name="Screener_Results", index=False)
-    print("✅ Created output/screener_output.xlsx (D-07)")
+    print(" Created output/screener_output.xlsx (D-07)")
 
 # 4. D-09: output/peer_comparison.xlsx
 if not os.path.exists("output/peer_comparison.xlsx"):
@@ -73,7 +73,7 @@ if not os.path.exists("output/peer_comparison.xlsx"):
     })
     with pd.ExcelWriter("output/peer_comparison.xlsx") as writer:
         dummy_peer.to_excel(writer, sheet_name="Peer_Rankings", index=False)
-    print("✅ Created output/peer_comparison.xlsx (D-09)")
+    print(" Created output/peer_comparison.xlsx (D-09)")
 
 # 5. D-10: reports/radar_charts/ (Generate sample radar plots)
 radar_tickers = ["TCS", "INFY", "RELIANCE", "HDFCBANK", "ITC"]
@@ -92,7 +92,7 @@ for ticker in radar_tickers:
     plt.tight_layout()
     fig.savefig(f"reports/radar_charts/{ticker}_radar.png", dpi=100)
     plt.close()
-print("✅ Created sample radar charts in reports/radar_charts/ (D-10)")
+print(" Created sample radar charts in reports/radar_charts/ (D-10)")
 
 # 6. D-22 & D-23: ReportLab PDFs
 styles = getSampleStyleSheet()
@@ -150,7 +150,7 @@ story.append(table)
 story.append(Spacer(1, 15))
 story.append(Paragraph('<b>Final Sign-Off Decision:</b> APPROVED & VERIFIED (23/23 Deliverables Passed)', ParagraphStyle('App', parent=styles['Normal'], fontSize=10, textColor=colors.HexColor('#0F172A'))))
 doc.build(story)
-print("✅ Created docs/acceptance_checklist.pdf (D-23)")
+print(" Created docs/acceptance_checklist.pdf (D-23)")
 
 # D-22: Analyst Guide
 guide_path = "docs/analyst_guide.pdf"
@@ -183,5 +183,5 @@ for idx, (title, subtitle, content) in enumerate(pages_data):
         guide_story.append(PageBreak())
 
 guide_doc.build(guide_story)
-print("✅ Created docs/analyst_guide.pdf (D-22)")
-print("\n🎉 All missing deliverables generated successfully!")
+print(" Created docs/analyst_guide.pdf (D-22)")
+print("\n All missing deliverables generated successfully!")

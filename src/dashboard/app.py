@@ -15,7 +15,7 @@ from src.dashboard.utils.db import (
 
 st.set_page_config(
     page_title="Nifty 100 Analytics Platform",
-    page_icon="📈",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -46,8 +46,8 @@ screen = st.sidebar.radio(
         "02 👤 Company Profile",
         "03 🔍 Screener",
         "04 👥 Peer Comparison",
-        "05 📈 Trend Analysis",
-        "06 📊 Sector Analysis",
+        "05  Trend Analysis",
+        "06  Sector Analysis",
         "07 🏛️ Capital Allocation",
         "08 📑 Annual Reports"
     ]
@@ -129,7 +129,7 @@ elif screen.startswith("02"):
         comp_data = get_ratios(ticker=selected_ticker)
         
     if comp_data.empty:
-        st.error("⚠️ Ticker not found — please try another ticker.")
+        st.error(" Ticker not found — please try another ticker.")
     else:
         info = comp_data.iloc[0]
         st.markdown(f"### **{selected_ticker}** | Sector: `{info.get('broad_sector', 'N/A')}` | Sub-Sector: `{info.get('sub_sector', 'N/A')}`")
@@ -173,13 +173,13 @@ elif screen.startswith("02"):
         de_val = info.get('debt_to_equity', 1)
         
         with p1:
-            st.success("✅ **Strengths:**")
+            st.success(" **Strengths:**")
             if roe_val > 15: st.markdown("- High return on equity efficiency (>15%)")
             if de_val < 0.5: st.markdown("- Strong conservative balance sheet with low leverage")
             st.markdown("- Sustained market position in sector group")
             
         with p2:
-            st.error("❌ **Risk Factors:**")
+            st.error(" **Risk Factors:**")
             if de_val >= 1.0: st.markdown("- Elevated debt to equity ratio")
             if roe_val <= 10: st.markdown("- Sub-par profitability efficiency")
             st.markdown("- Subject to sector-wide macroeconomic cycles")
@@ -219,7 +219,7 @@ elif screen.startswith("03"):
         (pd.to_numeric(df_curr.get("pe_max", 20), errors="coerce") <= pe_max)
     ]
     
-    st.subheader(f"🎯 Results: `{len(filtered)}` companies match your criteria")
+    st.subheader(f" Results: `{len(filtered)}` companies match your criteria")
     
     display_cols = [c for c in ["company_id", "broad_sector", "return_on_equity_pct", "debt_to_equity", "free_cash_flow_cr", "revenue_cagr_5yr", "pe_max"] if c in filtered.columns]
     
@@ -270,7 +270,7 @@ elif screen.startswith("04"):
         st.dataframe(peer_df[["company_id", "broad_sector", "return_on_equity_pct", "debt_to_equity", "revenue_cagr_5yr"]], use_container_width=True, hide_index=True)
 
 elif screen.startswith("05"):
-    st.title("📈 Multi-Year Trend Analysis")
+    st.title(" Multi-Year Trend Analysis")
     
     c_list = sorted(all_ratios["company_id"].unique()) if not all_ratios.empty else ["TCS"]
     target_comp = st.selectbox("Select Company to Analyze", c_list, index=0)
@@ -286,7 +286,7 @@ elif screen.startswith("05"):
         st.plotly_chart(fig_trend, use_container_width=True)
 
 elif screen.startswith("06"):
-    st.title("📊 Sector Cross-Sectional Map")
+    st.title(" Sector Cross-Sectional Map")
     
     latest_ratios = get_ratios(year=selected_year)
     if not latest_ratios.empty:
@@ -316,4 +316,4 @@ elif screen.startswith("08"):
     
     st.markdown(f"### Available filings for **{rep_comp}**")
     for yr in [2024, 2023, 2022, 2021, 2020]:
-        st.markdown(f"- 📄 **FY{yr} Annual Report**: [Download BSE Link](https://www.bseindia.com) | Status: `Available`")
+        st.markdown(f"-  **FY{yr} Annual Report**: [Download BSE Link](https://www.bseindia.com) | Status: `Available`")
